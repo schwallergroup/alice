@@ -33,6 +33,8 @@ adapts to the reaction system and objectives of the optimisation campaign at han
 
 Requires Python 3.10+.
 
+A clean installation takes approximately **4–5 minutes**, including environment creation and dependency installation, depending on network speed.
+
 ```bash
 git clone https://github.com/schwallergroup/alice.git
 cd alice
