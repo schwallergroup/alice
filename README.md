@@ -103,6 +103,8 @@ Launch a single run with:
 python train_master.py --config configs/<dataset>/<config>.yaml
 ```
 
+With the default `*_llm.yaml` configs and seed 1, Ni Suzuki took **1 min 58 s**, Pd Suzuki **7 min 11 s**, and Pd sulfonamide **8 min 53 s** on an NVIDIA RTX A6000 (48 GB) with T5-base cached.
+
 W&B cloud tracking can be disabled by using (this still writes the local result CSV files and plots):
 
 ```bash
